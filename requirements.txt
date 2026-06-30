@@ -1,0 +1,8 @@
+streamlit
+requests
+spacy
+pandas
+fpdf2
+langdetect
+transformers
+torch
